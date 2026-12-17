@@ -16,7 +16,9 @@ const defaultPidFile = "/tmp/frptables.pid"
 
 // getPidFile 获取 PID 文件路径
 func getPidFile() string {
-	// 可以根据配置覆盖，暂时用默认值
+	if Cfg.PidFile != "" {
+		return Cfg.PidFile
+	}
 	return defaultPidFile
 }
 

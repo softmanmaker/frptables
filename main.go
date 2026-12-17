@@ -43,6 +43,7 @@ func main() {
 
 	if *s == "reload" {
 		// 如果是reload，发送reload指令后退出
+		_ = config.Init(*c)
 		err := config.SendReload()
 		if err != nil {
 			fmt.Println("Reload error:", err)

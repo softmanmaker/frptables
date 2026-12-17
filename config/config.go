@@ -37,6 +37,7 @@ var Cfg Conf
 type Conf struct {
 	FrpsLog     string         `yaml:"frps_log,omitempty"`    // 监听的frps日志文件
 	Logs        string         `yaml:"logs,omitempty"`        // 自身日志文件
+	PidFile     string         `yaml:"pid_file,omitempty"`    // PID文件路径
 	NamePort    map[string]int `yaml:"name_port,omitempty"`   // 名字端口对应表
 	TablesType  string         `yaml:"tables_type,omitempty"` // 启用防火墙类型
 	AllowIp     []string       `yaml:"allow_ip,omitempty"`    // ip白名单
